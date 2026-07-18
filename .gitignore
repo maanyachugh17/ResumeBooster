@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+
+# Resumes and derived content contain personal data.
+data/uploads/
+data/raw/
+data/processed/
+data/index/
+data/output/
+
+*.log
+.DS_Store
+Thumbs.db
